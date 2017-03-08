@@ -1,0 +1,11 @@
+Welcome to the pyflamestk wiki!
+
+## Coding and Documentation Standards:
+pyFlamesTk is written entirely in Python 3 and will not be backported to Python 2.  If you want to help develop pyFlamesTk, I will gladly accept contributions, although I will likely integrate your code to my liking.  I will generally try to keep the public functions fairly stable, and update the example scripts.
+
+The coding style guide should generally follow the coding convention as outlined in [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) and use [Google's style guide](https://google.github.io/styleguide/pyguide.html).  The document strings should follow the Google style docstrings as supported by [Sphynx docstring](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html).  However, I'm somewhat of a practical programmer and if the code works, then it works.
+
+## Use of the code
+This software development code is currently experimental and being incrementally developed by proving algorithms and methodology on simpler empirical potentials, before moving on to more complicated potentials.  As the package matures, it will become more naturally integrated.  I may refactor some of this code on a fairly regular basis, and I haven't really been keeping up on writing unit testing.  However, if you are using this code for research feel free to contact me via email, and I will help to get you running.
+
+The structure of this distribution contains four containers: (1) pyflamestk, which is a package for which I have not written an installation script, and I will not write an installation script until the code base becomes somewhat more stabilized and I can figure out version control releasing (2) examples, which are scripts which I have used to generate potentials, (3) tests, which contains the unit tests which are highly incomplete at this point, and (4) docs, which contains documentation on this project which will start off as just the sphynx documentation at this point. 
